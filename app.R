@@ -38,7 +38,7 @@ labels_V <- expression(V[A], V[D], V[G])
 # LOGO (soubor www/logo.png je volitelný)
 # -------------------------------------------------------------------
 logo_soubor <- "logo.png"
-logo_odkaz  <- "https://www.mendelu.cz"
+logo_odkaz  <- "https://umfgz.af.mendelu.cz"
 logo_text   <- "MENDELU"
 logo_vyska  <- 36
 
@@ -329,7 +329,7 @@ ui <- navbarPage(
       h4("Obsah záložek"),
       tags$ol(
         tags$li(tags$b("Jeden lokus:"), " genotypové hodnoty ", HTML("+<i>a</i>, <i>d</i>, −<i>a</i>"),
-                ", plemenná hodnota, dominanční odchylka, ", HTML(paste0(Vs("A"), ", ", Vs("D"))),
+                ", aditivní (plemenná) hodnota genotypu A, dominanční odchylka D, ", HTML(paste0(Vs("A"), ", ", Vs("D"))),
                 " a heritabilita; regresní výklad α."),
         tags$li(tags$b("Frekvence alel a dominance:"), " jak se složky variance mění s frekvencí alely při různém stupni dominance."),
         tags$li(tags$b("Polygenní populace a heritabilita:"), " simulace mnoha lokusů, rozklad G, E, P a odhad ",
